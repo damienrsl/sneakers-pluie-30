@@ -1,0 +1,5 @@
+captures/
+outils/
+.DS_Store
+*.avant-*
+*.bak-*
